@@ -1,0 +1,7 @@
+* {
+  margin: 0;
+}
+.App {
+  background-color: #111;
+  /* inside app, otherwise black takes over the banner as well */
+}
